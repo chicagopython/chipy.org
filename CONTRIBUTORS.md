@@ -9,6 +9,7 @@
 * [Cameron Rudnick](https://github.com/camrudnick)
 * [Carl Karsten](https://github.com/CarlFK)
 * [Dave Bertrand](https://github.com/db654)
+* [eevelweezel](https://github.com/eevelweezel)
 * [Jerry Dumblauskas](https://github.com/jerry-dumblauskas)
 * [Joe Jasinski](https://github.com/JoeJasinski)
 * [Ken Wasetis](https://github.com/ctxlken)

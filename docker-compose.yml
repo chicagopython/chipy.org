@@ -1,11 +1,11 @@
 services:
 
   db:
-    image: postgres:18-alpine
+    image: postgres:14-alpine
     env_file:
       - docker/docker.env
     volumes:
-      - pg_data:/var/lib/postgresql/17/data
+      - pg_data:/var/lib/postgresql/data
     ports:
       - "5432:5432"
     environment:
